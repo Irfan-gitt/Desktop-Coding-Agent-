@@ -1,1 +1,1 @@
-mcp
+mcp[cli]<2
